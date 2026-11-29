@@ -20,5 +20,6 @@ Trang này là bản khung. Các chương sẽ được bổ sung dần và mụ
 0. Dữ liệu và kiểm tra điều kiện đề bài
 1. EDA dữ liệu bảng
 2. Tiền xử lý dữ liệu bảng
-3. Tiền xử lý dữ liệu văn bản
-4. Báo cáo so sánh và thảo luận
+3. EDA dữ liệu văn bản
+4. Tiền xử lý dữ liệu văn bản
+5. Báo cáo so sánh và thảo luận
