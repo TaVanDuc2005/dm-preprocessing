@@ -10,7 +10,7 @@
 
 | Phần | Dạng dữ liệu | Tập dữ liệu | Quy mô | Nguồn |
 |---|---|---|---|---|
-| (a) | Bảng | Adult Census Income | 32.561 dòng, 14 thuộc tính + 1 nhãn | [Hugging Face](https://huggingface.co/datasets/scikit-learn/adult-census-income) (gốc: [UCI](https://archive.ics.uci.edu/dataset/2/adult)) |
+| (a) | Bảng | Adult Census Income | 32.561 dòng (tập `adult.data` gốc), 14 thuộc tính + 1 nhãn | [Hugging Face](https://huggingface.co/datasets/scikit-learn/adult-census-income) (gốc: [UCI](https://archive.ics.uci.edu/dataset/2/adult)) |
 | (b) | Văn bản | IMDB Movie Reviews | 50.000 review, 2 nhãn | [Hugging Face](https://huggingface.co/datasets/stanfordnlp/imdb) (gốc: [Stanford](https://ai.stanford.edu/~amaas/data/sentiment/)) |
 
 **Adult Census Income:** dữ liệu điều tra dân số Mỹ năm 1994. Gồm 6 thuộc tính số (`age`, `fnlwgt`, `education.num`, `capital.gain`, `capital.loss`, `hours.per.week`) và 8 thuộc tính phân loại (`workclass`, `education`, `marital.status`, `occupation`, `relationship`, `race`, `sex`, `native.country`). Nhãn `income` cho biết thu nhập `>50K` hay `<=50K` (mất cân bằng khoảng 76/24). Giá trị thiếu ký hiệu `?` ở `workclass`, `occupation` và `native.country`.
@@ -37,6 +37,13 @@ jupyter book start               # xem thử book trên máy
 jupyter book build --html        # build ra thư mục _build/html
 ```
 
+Mỗi notebook chạy độc lập, không phụ thuộc thứ tự. Lần chạy đầu tiên, các notebook tự tải thêm:
+
+- Dữ liệu NLTK (`punkt`, `punkt_tab`, `stopwords`, `wordnet`, `omw-1.4`).
+- Model [`sentence-transformers/all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), khoảng 90 MB.
+
+Toàn bộ 5 notebook chạy trên CPU mất khoảng 35 phút; hai notebook tiền xử lý chiếm phần lớn thời gian.
+
 Book hiển thị output đã lưu sẵn trong notebook. Vì vậy cần chạy lại toàn bộ notebook (Restart & Run All) trước khi commit. Mỗi lần push lên nhánh `main`, GitHub Actions ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)) sẽ build và xuất bản book lên GitHub Pages.
 
 ## Cấu trúc repo
@@ -49,6 +56,7 @@ book/
   02_preprocessing_tabular.ipynb  tiền xử lý dữ liệu bảng (6 kỹ thuật), khoảng 17 phút để chạy
   03_EDA_text.ipynb               EDA văn bản: độ dài, từ vựng, TTR, Zipf
   04_preprocessing_text.ipynb     tiền xử lý văn bản (6 kỹ thuật), khoảng 15 phút để chạy
+  report.md                       báo cáo so sánh và thảo luận
   utils/                          code dùng chung (cấu hình, tải dữ liệu, làm sạch văn bản)
 data/
   raw/                            dữ liệu gốc (không push)
@@ -61,4 +69,6 @@ requirements.txt                  danh sách thư viện
 
 - Adult Census Income: https://archive.ics.uci.edu/dataset/2/adult
 - IMDB: Maas et al. (2011), *Learning Word Vectors for Sentiment Analysis*, ACL. https://ai.stanford.edu/~amaas/data/sentiment/
+- Sentence Transformer `all-MiniLM-L6-v2`: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
 - Jupyter Book 2 / MyST: https://mystmd.org/guide
+- Danh sách tài liệu khoa học đầy đủ nằm ở cuối chương [book/report.md](book/report.md).

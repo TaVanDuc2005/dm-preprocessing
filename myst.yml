@@ -16,8 +16,7 @@ project:
     - file: book/02_preprocessing_tabular.ipynb
     - file: book/03_EDA_text.ipynb
     - file: book/04_preprocessing_text.ipynb
-    # Các chương sẽ được thêm dần ở các bước sau:
-    # - file: book/report.md
+    - file: book/report.md
 site:
   template: book-theme
   title: Tiền xử lý dữ liệu
