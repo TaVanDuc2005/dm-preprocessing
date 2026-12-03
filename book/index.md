@@ -31,7 +31,7 @@ Nếu chỉ có ít thời gian, hãy đọc [chương báo cáo](report.md) tr�
 ## Một số kết quả chính
 
 - **"Nhiễu" thường mang thông tin.** Ngoại lai `capital.gain = 99999` có 100% thu nhập >50K. Điểm số dạng `x/10` trong review, sau khi chuyển thành token `ratinglow` / `ratinghigh`, đứng hạng 3 và 5 về lượng thông tin trên toàn bộ từ vựng. Xóa chúng theo quy trình "làm sạch" chuẩn làm mô hình kém đi.
-- **Sai lầm trong cách đánh giá tạo ra kết quả đẹp nhưng sai**, đo bằng các thí nghiệm cố ý làm sai. Target Encoding không cross-fitting tạo khoảng chênh 0,29 F1 giữa train và test. SMOTE trước khi chia làm con số báo cáo tăng từ 0,799 lên 0,882, chủ yếu vì tập đánh giá chứa mẫu tổng hợp và sai tỷ lệ lớp.
+- **Sai lầm trong cách đánh giá tạo ra kết quả đẹp nhưng sai**, đo bằng các thí nghiệm cố ý làm sai. Target Encoding không cross-fitting tạo khoảng chênh 0,29 F1 giữa train và test. SMOTE trước khi chia làm con số báo cáo tăng từ 0,791 lên 0,874, chủ yếu vì tập đánh giá chứa mẫu tổng hợp và sai tỷ lệ lớp.
 - **Thước đo nội tại có thể mâu thuẫn với hiệu năng thực tế.** Ví dụ: VIF thấp nhất cho F1 thấp nhất, silhouette cao nhất cho F1 thấp nhất.
 
 ## Tái lập kết quả
