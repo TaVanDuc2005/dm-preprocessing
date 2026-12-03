@@ -39,7 +39,7 @@ jupyter book build --html        # build ra thư mục _build/html
 
 Mỗi notebook chạy độc lập, không phụ thuộc thứ tự. Lần chạy đầu tiên, các notebook tự tải thêm:
 
-- Dữ liệu NLTK (`punkt`, `punkt_tab`, `stopwords`, `wordnet`, `omw-1.4`).
+- Dữ liệu NLTK (`punkt`, `punkt_tab`, `stopwords`, `wordnet`, `omw-1.4`, `averaged_perceptron_tagger_eng`).
 - Model [`sentence-transformers/all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), khoảng 90 MB.
 
 Toàn bộ 5 notebook chạy trên CPU mất khoảng 35 phút; hai notebook tiền xử lý chiếm phần lớn thời gian.
