@@ -24,10 +24,6 @@ Với mỗi loại dữ liệu, đồ án thực hiện phân tích thống kê 
 | 4 | [Tiền xử lý dữ liệu văn bản](04_preprocessing_text.ipynb) | Chuẩn hóa 6 bước, 4 chiến lược tokenization, stop words, stemming, vector hóa, Sentence Transformer |
 | 5 | [Báo cáo so sánh và thảo luận](report.md) | Tổng hợp, so sánh xuyên suốt hai loại dữ liệu, hạn chế |
 
-```{tip}
-Nếu chỉ có ít thời gian, hãy đọc [chương báo cáo](report.md) trước. Mỗi kết luận ở đó đều dẫn về chương có số liệu và biểu đồ chi tiết.
-```
-
 ## Một số kết quả chính
 
 - **"Nhiễu" thường mang thông tin.** Ngoại lai `capital.gain = 99999` có 100% thu nhập >50K. Điểm số dạng `x/10` trong review, sau khi chuyển thành token `ratinglow` / `ratinghigh`, đứng hạng 3 và 5 về lượng thông tin trên toàn bộ từ vựng. Xóa chúng theo quy trình "làm sạch" chuẩn làm mô hình kém đi.
